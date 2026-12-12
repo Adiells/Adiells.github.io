@@ -1,35 +1,29 @@
-# Adiel Emilson — Landing Page & Portfólio
+# Adiel Emilson — Portfólio (`adiels.me`)
 
-Repositório da página principal/landing page (`adiels.me`), construída com **React**, **Vite** e estilizada sob a estética de um **terminal Linux minimalista** (paleta Dracula, tipografia JetBrains Mono, Starship prompt e status bar estilo Waybar/tmux).
+Repositório do meu portfólio pessoal e vitrine de projetos em **Machine Learning**, **Otimização Combinatória** e **Sistemas C++/Python**, construído com **React 19** e **Vite 7**.
 
 ---
 
 ## 🛠️ Stack Tecnológica
 
 - **Framework**: [React 19](https://react.dev/) + [Vite 7](https://vitejs.dev/)
-- **Estilização**: CSS Modules + Tokens CSS puros (sem frameworks CSS pesados)
-- **Tema**: [Dracula Theme](https://draculatheme.com/)
-- **Tipografia**: [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
+- **Estilização**: CSS Modules + Design Tokens (`Dark Mineral` / `Light Industrial` em `src/styles/tokens.css`)
+- **Tipografia**: `Space Grotesk` · `Plus Jakarta Sans` · `JetBrains Mono`
 - **Testes**: [Vitest](https://vitest.dev/) + [jsdom](https://github.com/jsdom/jsdom)
+- **Deploy**: GitHub Actions (`.github/workflows/deploy.yml`) -> GitHub Pages (`https://adiels.me/`)
 
 ---
 
-## 🚀 Funcionalidades & Destaques
+## 🚀 Estrutura & Destaques
 
-- **Identidade Linux/Unix Autêntica**:
-  - Hero com comando `whoami`, foto de perfil em destaque, biografia e metadados com badges de permissão POSIX (`-rwxr-xr-x`).
-  - Gaveta expansível com `fastfetch` trazendo o logo ASCII do Manjaro Linux, especificações de kernel/stack e cálculo dinâmico de `Uptime`.
-  - Cabeçalhos de seção com animação de digitação automática (*typewriter*).
-  - Catálogo de projetos formatado como listagem `ls -l` com reprodução automática de vídeos `.webm` via IntersectionObserver.
-  - Linha do tempo de laboratórios e ligas acadêmicas formatada no estilo `journalctl -u career --reverse`.
-  - Visualização de competências técnicas em árvore de diretórios ASCII estilo `tree skills/`.
-  - Contato com visualização de código em `cat contact.json` e botão com cópia rápida para o clipboard.
-
-- **Shell Interativo Opcional (`⌘K` / `Ctrl+K` / `/`)**:
-  - Modal com terminal interativo `zsh`.
-  - Comandos de navegação rápida: `cd projects`, `about`, `skills`, `open neuroevolution-snake`.
-  - Histórico persistente no `localStorage` navegável com `↑`/`↓` e autocompletar via tecla `Tab`.
-  - Easter eggs clássicos: `sudo`, `pacman`, `yay`, `vim`, `rm -rf /`, `uname -a`.
+- **Projetos em Destaque (`src/data/portfolioData.js`)**:
+  - **Fair Sequences — RTVP (MS-VNS)** *(Flagship)*: Metaheurística MS-VNS em C++17 com busca local VND (3 vizinhanças *shift*) e perturbações multinível.
+  - **Music2Chart**: Pipeline de Deep Learning + Audio DSP (PyTorch) para transcrição de áudio em charts `.chart`/`.sng` com preview 3D.
+  - **SEMEAR — Market Intelligence**: Plataforma de inteligência de mercado (LightGBM + Category Encoders + FastAPI) com dados da Receita Federal e IBGE para a Paraíba.
+  - **Neuroevolution Snake**: Agentes autônomos evoluídos por algoritmos genéticos e redes neurais MLP.
+  - **Structured Recommendation System**: Motor híbrido Python/C++17 via `pybind11` com interface TUI em Textual.
+- **Pipeline Interativo**: Cada projeto exibe arquitetura em 3 estágios (`INPUT / INGESTION` → `CORE ENGINE` → `OUTPUT / RUNTIME`) e previews `.webm`.
+- **Command Palette (`⌘K` / `Ctrl+K` / `/`)**: Terminal interativo com histórico, autocompletar por `Tab` e navegação rápida entre seções.
 
 ---
 
@@ -37,49 +31,53 @@ Repositório da página principal/landing page (`adiels.me`), construída com **
 
 ```bash
 # Instalar dependências
-npm install
+npm ci
 
 # Iniciar servidor de desenvolvimento (http://localhost:4173)
 npm run dev
 
-# Executar testes unitários
+# Executar testes unitários e de contrato de dados
 npm test
 
-# Executar o linter
-npm run lint
-
-# Gerar build de produção
+# Gerar build de produção (dist/)
 npm run build
 
 # Pré-visualizar o build localmente
 npm run preview
-
-# Deploy para o GitHub Pages
-npm run deploy:gh
 ```
+
+---
+
+## 🔄 Deploy Automático (CI/CD)
+
+O deploy para o GitHub Pages é automatizado pelo workflow [deploy.yml](.github/workflows/deploy.yml):
+- A cada `push` na branch `main`, o GitHub Actions executa `npm ci`, `npm test`, `npm run build` e publica a pasta `dist/` diretamente no GitHub Pages.
+- Não é necessário versionar `dist/` ou `docs/`, nem manter uma branch `gh-pages`.
 
 ---
 
 ## 📂 Estrutura de Diretórios
 
-```
-├── public/                # Assets estáticos (imagens .webp, vídeos .webm, favicon, CNAME)
+```text
+├── .agents/skills/        # Skills locais do projeto (ex.: portfolio-skills-taxonomy)
+├── .github/workflows/     # Pipeline de CI/CD para o GitHub Pages
+├── public/                # Assets estáticos (.webm, .webp, favicons, CNAME, llms*.txt)
 ├── src/
 │   ├── components/
-│   │   ├── layout/        # StatusBar (Waybar/tmux) e Footer
-│   │   ├── sections/      # Hero, Projects, Experience, Skills, Contact, FastfetchBlock
+│   │   ├── layout/        # TopBar e Footer
+│   │   ├── sections/      # Hero, Projects, Experience, Skills, Contact
 │   │   ├── shell/         # CommandPalette, ShellOutput, ShellViews
-│   │   └── ui/            # Prompt, Pane, PermBadge, Cursor, Tag, CommandButton, SectionHeader
-│   ├── data/              # portfolioData.js (Fonte única de dados)
-│   ├── hooks/             # useTerminal, useActiveSection, useSectionNav, useHotkey, useTypewriter, useClock
-│   ├── styles/            # tokens.css (Design tokens Dracula)
-│   ├── terminal/          # Parser, Autocomplete, Virtual Filesystem, Command Registry e Testes
+│   │   └── ui/            # Ícones e componentes base
+│   ├── data/              # portfolioData.js (fonte única de dados)
+│   ├── hooks/             # Hooks de navegação, tema, atalhos e terminal
+│   ├── styles/            # tokens.css (Dark Mineral / Light Industrial)
+│   ├── terminal/          # Parser, autocomplete, comandos e testes Vitest
 │   ├── App.jsx            # Layout principal
-│   ├── index.css          # Reset e estilos globais
-│   └── main.jsx           # Entrypoint do React
-├── index.html             # Template HTML com fontes e metadados
+│   └── main.jsx           # Entrypoint React
+├── AGENTS.md              # Instruções para agentes de IA
+├── index.html             # Metadados SEO e JSON-LD
 ├── package.json           # Dependências e scripts
-└── vite.config.js         # Configuração do Vite e Vitest
+└── vite.config.js         # Configuração Vite + Vitest
 ```
 
 ---
@@ -87,6 +85,7 @@ npm run deploy:gh
 ## 👤 Autor
 
 **Adiel Emilson**
+- Website: [adiels.me](https://adiels.me/)
 - GitHub: [@adiells](https://github.com/adiells)
 - LinkedIn: [Adiel Emilson](https://linkedin.com/in/adielemilson)
 - E-mail: [adielenilson@gmail.com](mailto:adielenilson@gmail.com)
