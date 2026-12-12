@@ -1,6 +1,6 @@
 # Adiel Emilson
 
-> Student and researcher in Data Science & Artificial Intelligence at UFPB (Federal University of Paraíba). Researching deep learning architectures, audio DSP, computer vision, and high-performance C++/Python systems.
+> Student and researcher in Data Science & Artificial Intelligence at UFPB (Federal University of Paraíba). Researching machine learning architectures, combinatorial optimization, audio DSP, and high-performance C++/Python systems.
 
 Full documentation and complete context: https://adiels.me/llms-full.txt
 
@@ -18,15 +18,14 @@ Full documentation and complete context: https://adiels.me/llms-full.txt
 
 ## Core Focus Areas
 
-- **Deep Learning & Audio DSP**: PyTorch neural networks, STFT, spectral audio processing, neural stem separation.
-- **Computer Vision & Robotics**: Real-time object detection (YOLO), OpenCV, ROS (Robot Operating System), autonomous control.
-- **High-Performance C++ & Python**: C++17 compute kernels, pybind11 interoperability, vector similarity, native matrix operations.
-- **Data Engineering & Interactive Systems**: Statistical analysis, analytical data pipelines, React, Three.js 3D web previewers.
+- **Machine Learning & AI**: Supervised & ensemble learning, deep learning & neural networks, representation learning & embeddings, PyTorch & Scikit-learn, audio signal processing (DSP).
+- **Optimization & C++ Systems**: Combinatorial optimization, metaheuristics & local search, evolutionary computation, algorithms & data structures, C++17 & pybind11.
+- **Data Engineering & Backend Systems**: Python, SQL & analytical engines, data wrangling & feature engineering, columnar storage & pipelines, REST APIs & model serving, Docker & Linux.
 
 ## Key Projects
 
-- [Music2Chart](https://music2chart.adiels.me/): AI-powered web tool to convert audio tracks (MP3, WAV, FLAC) into Clone Hero and YARG charts with real-time in-browser 3D Highway preview. Generates tournament-grade `.chart` and `.sng` packages.
-- [GitHub Profile (Adiells)](https://github.com/adiells): Open-source repositories and research implementations.
-- [Snake AI & Neuroevolution](https://github.com/adiells): Genetic algorithms and neural controllers trained for spatial navigation and real-time decision-making.
-- [High-Performance Vector Recommendation Kernel](https://github.com/adiells): Native C++17 compute engine with pybind11 integration for sub-millisecond similarity scoring.
-- [Autonomous Robotic Perception](https://github.com/adiells): ROS-integrated visual tracking and obstacle avoidance pipeline for mobile robotics.
+- [Music2Chart](https://music2chart.adiels.me/): AI-powered web tool to convert audio tracks (MP3, WAV, FLAC) into Clone Hero and YARG charts with real-time 3D Highway preview.
+- [Fair Sequences — RTVP (MS-VNS)](https://github.com/Adiells/rtvp): C++17 Multi-Start Variable Neighborhood Search solver for the Response Time Variability Problem.
+- [SEMEAR — Market Intelligence](https://github.com/Adiells/SEMEAR): Predictive risk and business survival platform using Receita Federal data, LightGBM, and FastAPI.
+- [Neuroevolution Snake](https://github.com/Adiells/neuro-evolution-snake): Autonomous neural-network agents evolved via genetic selection, crossover, and mutation.
+- [Structured Recommendation System](https://github.com/Adiells/structured-recommendation-system): Native C++17 collaborative filtering engine with pybind11 integration and Textual TUI.

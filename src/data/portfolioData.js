@@ -11,13 +11,13 @@ export const profile = {
   careerStart: '2025-06-01',
   affiliations: ['UFPB', 'TAIL', 'Cortechx League', 'LASER Lab'],
   focusAreas: [
-    'Deep Learning & Audio DSP',
-    'Computer Vision & Robotics',
+    'Machine Learning & Audio DSP',
+    'Combinatorial Optimization',
     'C++/Python Systems',
   ],
   bio: [
-    'I research and engineer machine learning architectures, signal processing pipelines, and high-performance software systems at the Federal University of Paraíba (UFPB).',
-    'My work bridges deep learning models and low-level execution—combining PyTorch neural networks, C++ computational kernels via pybind11, and real-time interactive visualizers into production-grade tools.',
+    'I research and engineer machine learning architectures, combinatorial optimization solvers, and high-performance data systems at the Federal University of Paraíba (UFPB).',
+    'My work bridges applied ML models and low-level execution—combining PyTorch neural networks, semantic embeddings, LightGBM tabular pipelines, and C++17 computational kernels via pybind11.',
   ],
 };
 
@@ -52,7 +52,7 @@ export const system = {
   font: 'Space Grotesk · Plus Jakarta Sans · JetBrains Mono',
   editor: 'PyTorch · C++17 · Python 3.12',
   cpu: 'Data Science & AI @ UFPB',
-  gpu: 'PyTorch · Audio DSP · Computer Vision',
+  gpu: 'PyTorch · LightGBM · Optimization · C++17',
   memory: 'C++17 / pybind11 / Python Runtime',
   locale: 'João Pessoa, Brazil (UTC-3)',
 };
@@ -61,51 +61,51 @@ export const skills = [
   {
     layer: '01',
     icon: 'Brain',
-    slug: 'ml-computer-vision',
-    title: 'Machine Learning & Computer Vision',
-    subtitle: 'Neural Architectures · Signal & Visual Perception',
+    slug: 'ml-and-ai',
+    title: 'Machine Learning & AI',
+    subtitle: 'Deep Learning · Statistical Modeling · Representations',
     description:
-      'End-to-end training and inference pipelines spanning deep neural networks, spectral audio processing, real-time object detection, and evolutionary optimization.',
+      'End-to-end training and inference pipelines spanning deep neural networks, supervised and ensemble learning, representation learning, and signal processing.',
     items: [
-      'PyTorch',
-      'Deep Learning',
-      'Computer Vision (YOLO / OpenCV)',
-      'Audio DSP & STFT',
-      'Neuroevolution & Genetic Algorithms',
-      'Scikit-learn',
+      'Supervised & Ensemble Learning',
+      'Deep Learning & Neural Networks',
+      'Representation Learning & Embeddings',
+      'PyTorch & Scikit-learn',
+      'Model Evaluation & Validation',
+      'Audio Signal Processing (DSP)',
     ],
   },
   {
     layer: '02',
     icon: 'Cpu',
-    slug: 'high-performance-robotics',
-    title: 'High-Performance & Robotics Systems',
-    subtitle: 'Native C++ Kernels · Autonomous Control',
+    slug: 'optimization-cpp-systems',
+    title: 'Optimization & C++ Systems',
+    subtitle: 'Metaheuristics · Evolutionary Search · Native Execution',
     description:
-      'Low-latency native computation, Python/C++ interoperability, and embedded robotic perception and control loops engineered for deterministic execution.',
+      'Low-latency native computation, Python/C++ interoperability, and metaheuristic solvers engineered for combinatorial and evolutionary optimization.',
     items: [
-      'C++',
-      'pybind11',
-      'ROS (Robot Operating System)',
-      'Embedded Systems',
-      'Algorithmic Control',
-      'Similarity & Matrix Kernels',
+      'C++17 & pybind11',
+      'Combinatorial Optimization',
+      'Metaheuristics & Local Search',
+      'Evolutionary Computation',
+      'Algorithms & Data Structures',
+      'Complexity Analysis & Benchmarking',
     ],
   },
   {
     layer: '03',
     icon: 'ChartLineUp',
-    slug: 'data-engineering-interfaces',
-    title: 'Data Engineering & Interactive Interfaces',
-    subtitle: 'Analytical Pipelines · Technical Web Systems',
+    slug: 'data-engineering-backend',
+    title: 'Data Engineering & Backend Systems',
+    subtitle: 'Analytical Pipelines · Storage · Model Serving',
     description:
-      'Structured data ingestion, statistical modeling, and high-contrast web interfaces that expose complex model telemetry and 3D previews in real time.',
+      'Structured data ingestion, feature engineering, columnar analytics, and production APIs built for large-scale tabular and transactional workloads.',
     items: [
       'Python',
-      'Pandas & Data Pipelines',
-      'Statistical Analysis',
-      'React & 3D Web Previewers',
-      'Model Serving & APIs',
+      'SQL & Analytical Engines',
+      'Data Wrangling & Feature Engineering',
+      'Columnar Storage & Pipelines',
+      'REST APIs & Model Serving',
       'Docker & Linux',
     ],
   },
@@ -121,22 +121,22 @@ export const experiences = [
     domain: 'Machine Learning & Applied AI Research',
     icon: 'Brain',
     description:
-      'Design and evaluate deep learning architectures, applied machine learning pipelines, and collaborative research experiments within UFPB’s AI league.',
+      'Research and evaluate machine learning architectures, semantic embeddings, hybrid recommendation pipelines, diversity re-ranking, and offline evaluation benchmarks within UFPB’s AI league.',
     image: 'TAIL.webp',
-    tags: ['Artificial Intelligence', 'Machine Learning', 'Deep Learning', 'Applied Research'],
+    tags: ['Machine Learning', 'Embeddings', 'Recommendation Systems', 'Applied Research'],
   },
   {
     id: 'cortechx',
     title: 'Cortechx League',
-    subtitle: 'Human-Computer Interaction & Data Systems',
+    subtitle: 'Data Systems & Applied Intelligence',
     role: 'Data Researcher',
     date: 'July 2025 - Present',
-    domain: 'Data Engineering & Human-Computer Interaction',
+    domain: 'Data Engineering & Predictive Modeling',
     icon: 'Users',
     description:
-      'Architect data engineering workflows, analytical pipelines, and interactive React interfaces supporting human-computer interaction research.',
+      'Architect data engineering workflows, analytical pipelines with DuckDB/Parquet, and machine learning inference services for public and market intelligence datasets.',
     image: 'cortechx.webp',
-    tags: ['Python', 'Data Engineering', 'AI Research', 'Data Analysis', 'React'],
+    tags: ['Python', 'Data Engineering', 'LightGBM', 'FastAPI', 'DuckDB'],
   },
   {
     id: 'laser',
@@ -252,7 +252,98 @@ const recommenderNodes = [
   },
 ];
 
+const rtvpMetrics = [
+  { label: 'Metaheuristic', value: 'MS-VNS + 3-Shift VND' },
+  { label: 'Core Runtime', value: 'C++17 (-O3)' },
+  { label: 'Objective', value: 'Cyclic Fair Sequences' },
+];
+
+const rtvpNodes = [
+  {
+    id: 'rtvp-input',
+    stage: 'INPUT / INGESTION',
+    title: 'RTVP Instance & Demand Vector Parser',
+    tech: 'C++17 · Sequence Parameters (D, n, d_i)',
+    detail:
+      'Parses problem instances defining total cyclic length D, symbol count n, and per-symbol demand d_i, initializing incremental variability tracking structures.',
+  },
+  {
+    id: 'rtvp-engine',
+    stage: 'CORE ENGINE',
+    title: 'MS-VNS & Variable Neighborhood Descent',
+    tech: 'C++17 · lotteryScheduling · VND · Perturbations',
+    detail:
+      'Builds weighted probabilistic initial solutions via lotteryScheduling, intensifies through three shift neighborhoods in VND, and escapes local optima with multi-level perturbations.',
+  },
+  {
+    id: 'rtvp-output',
+    stage: 'OUTPUT / RUNTIME',
+    title: 'Fair Cyclic Sequence & Benchmark Runner',
+    tech: 'C++17 · cat1..cat4 Benchmark Suite',
+    detail:
+      'Emits minimum-variability cyclic sequences and executes configurable multi-category time-bounded benchmarks with best, mean, and runtime telemetry.',
+  },
+];
+
+const semearMetrics = [
+  { label: 'Model', value: 'LightGBM + Encoders' },
+  { label: 'Data Source', value: 'Receita Federal + PB' },
+  { label: 'API Serving', value: 'FastAPI /predict' },
+];
+
+const semearNodes = [
+  {
+    id: 'semear-input',
+    stage: 'INPUT / INGESTION',
+    title: 'Receita Federal & Municipal Enrichment',
+    tech: 'Python · Pandas · Hugging Face Datasets',
+    detail:
+      'Ingests public business registry records and Paraíba municipal GDP indicators, normalizing capital, company size, and economic activity features.',
+  },
+  {
+    id: 'semear-engine',
+    stage: 'CORE ENGINE',
+    title: 'LightGBM Risk & Success Classifier',
+    tech: 'LightGBM · Scikit-learn · Category Encoders',
+    detail:
+      'Applies RobustScaler, Ordinal, and Target/Rare encoding pipelines to train gradient-boosted trees predicting small-business survival and risk.',
+  },
+  {
+    id: 'semear-output',
+    stage: 'OUTPUT / RUNTIME',
+    title: 'FastAPI Inference & Confidence Endpoint',
+    tech: 'FastAPI · Pydantic · OpenAPI /predict',
+    detail:
+      'Serves low-latency JSON predictions with calibrated confidence scores via validated REST endpoints for market intelligence consumption.',
+  },
+];
+
 export const projects = [
+  {
+    slug: 'rtvp-ms-vns',
+    title: 'Fair Sequences — RTVP (MS-VNS)',
+    category: 'COMBINATORIAL OPTIMIZATION & C++',
+    domain: 'Metaheuristics & Scheduling Optimization',
+    role: 'Algorithms & C++ Engineer',
+    year: '2025',
+    flagship: true,
+    highlight: 'C++17 Multi-Start Variable Neighborhood Search (MS-VNS) solver generating fair cyclic sequences for the Response Time Variability Problem.',
+    description:
+      'Native C++17 metaheuristic solver for the Response Time Variability Problem (RTVP). Combines probabilistic lottery construction, 3-shift Variable Neighborhood Descent (VND), and multi-level perturbations to minimize cyclic spacing variability across benchmark categories.',
+    tools: ['C++17', 'MS-VNS', 'VND', 'Metaheuristics', 'Combinatorial Optimization'],
+    icon: 'Cpu',
+    mediaType: 'video',
+    media: 'rtvp.webm',
+    link: null,
+    repo: 'https://github.com/Adiells/rtvp',
+    metrics: rtvpMetrics,
+    architectureNodes: rtvpNodes,
+    architecture: {
+      summary: 'Lottery Construction → 3-Shift VND Local Search → Multi-Level Perturbation → Fair Sequence',
+      metrics: rtvpMetrics,
+      nodes: rtvpNodes,
+    },
+  },
   {
     slug: 'music2chart',
     title: 'Music2Chart',
@@ -260,7 +351,7 @@ export const projects = [
     domain: 'Deep Learning & Audio Signal Processing',
     role: 'Lead ML & Systems Engineer',
     year: '2026',
-    flagship: true,
+    flagship: false,
     highlight: 'End-to-end deep learning pipeline converting raw audio into playable rhythm game charts with a 3D web previewer.',
     description:
       'Deep learning system that transcribes raw audio tracks into playable Clone Hero and YARG rhythm game charts (.chart / .sng). Combines spectral audio DSP with PyTorch neural networks for beat tracking, onset detection, and note quantization, paired with a real-time 3D highway visualizer.',
@@ -276,6 +367,31 @@ export const projects = [
       summary: 'Spectral Audio DSP → PyTorch Onset & Beat Net → 3D Highway & .chart Serializer',
       metrics: music2chartMetrics,
       nodes: music2chartNodes,
+    },
+  },
+  {
+    slug: 'semear',
+    title: 'SEMEAR — Market Intelligence',
+    category: 'MACHINE LEARNING & DATA PIPELINES',
+    domain: 'Tabular ML & Predictive Risk Modeling',
+    role: 'ML & Backend Engineer',
+    year: '2026',
+    flagship: false,
+    highlight: 'AI platform combining Receita Federal business data and LightGBM to predict risk and success for small businesses in Paraíba.',
+    description:
+      'Market intelligence platform that predicts business survival and risk for local companies in Paraíba using Receita Federal microdata, municipal GDP indicators, robust/target feature encoding, LightGBM classification, and a FastAPI inference service.',
+    tools: ['Python', 'LightGBM', 'Scikit-learn', 'Category Encoders', 'FastAPI'],
+    icon: 'ChartLineUp',
+    mediaType: 'video',
+    media: 'semear.webm',
+    link: 'https://github.com/Adiells/SEMEAR',
+    repo: 'https://github.com/Adiells/SEMEAR',
+    metrics: semearMetrics,
+    architectureNodes: semearNodes,
+    architecture: {
+      summary: 'Receita Federal Ingestion → Robust/Target Encoders + LightGBM → FastAPI /predict',
+      metrics: semearMetrics,
+      nodes: semearNodes,
     },
   },
   {

@@ -18,8 +18,8 @@ describe('Portfolio Data Contract (Precision Engineering & R&D Lab)', () => {
   it('exposes profile affiliations and focus areas', () => {
     expect(profile.affiliations).toEqual(['UFPB', 'TAIL', 'Cortechx League', 'LASER Lab']);
     expect(profile.focusAreas).toEqual([
-      'Deep Learning & Audio DSP',
-      'Computer Vision & Robotics',
+      'Machine Learning & Audio DSP',
+      'Combinatorial Optimization',
       'C++/Python Systems',
     ]);
     expect(Array.isArray(profile.bio)).toBe(true);
@@ -28,15 +28,17 @@ describe('Portfolio Data Contract (Precision Engineering & R&D Lab)', () => {
 
   it('defines structured architecture pipelines and flagship hierarchy for all projects', () => {
     expect(projects.map((p) => p.slug)).toEqual([
+      'rtvp-ms-vns',
       'music2chart',
+      'semear',
       'neuroevolution-snake',
       'structured-recommendation-system',
     ]);
 
-    const flagship = projects.find((p) => p.slug === 'music2chart');
+    const flagship = projects.find((p) => p.slug === 'rtvp-ms-vns');
     expect(flagship.flagship).toBe(true);
     expect(
-      projects.filter((p) => p.slug !== 'music2chart').every((p) => p.flagship === false)
+      projects.filter((p) => p.slug !== 'rtvp-ms-vns').every((p) => p.flagship === false)
     ).toBe(true);
 
     for (const project of projects) {
@@ -66,9 +68,9 @@ describe('Portfolio Data Contract (Precision Engineering & R&D Lab)', () => {
   it('organizes skills into 3 capability layers (01..03)', () => {
     expect(skills.map((s) => s.layer)).toEqual(['01', '02', '03']);
     expect(skills.map((s) => s.title)).toEqual([
-      'Machine Learning & Computer Vision',
-      'High-Performance & Robotics Systems',
-      'Data Engineering & Interactive Interfaces',
+      'Machine Learning & AI',
+      'Optimization & C++ Systems',
+      'Data Engineering & Backend Systems',
     ]);
     for (const layer of skills) {
       expect(layer.slug).toBeTruthy();

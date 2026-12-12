@@ -4,7 +4,7 @@
 
 - **Canonical URL**: https://adiels.me/
 - **Markdown Index**: https://adiels.me/llms.txt
-- **Last Updated**: 2026-10-23
+- **Last Updated**: 2026-12-12
 
 ---
 
@@ -12,7 +12,7 @@
 
 Adiel Emilson is an undergraduate student and researcher in Data Science & Artificial Intelligence at the Universidade Federal da Paraíba (UFPB) in João Pessoa, Paraíba, Brazil.
 
-His work bridges deep learning models and low-level computational execution: combining PyTorch neural networks, native C++ compute kernels via pybind11, and real-time interactive 3D web visualizations.
+His work bridges applied machine learning, combinatorial optimization, and low-level computational execution: combining PyTorch neural networks, semantic embeddings, LightGBM tabular pipelines, metaheuristic solvers, and C++17 compute kernels via pybind11.
 
 - **Full Name**: Adiel Emilson (known online as Adiells)
 - **Role**: Data Science & AI Student and Researcher
@@ -30,54 +30,54 @@ His work bridges deep learning models and low-level computational execution: com
 ### TAIL (Technology and Artificial Intelligence League)
 - **Role**: Trainee Researcher (June 2026 - Present)
 - **Domain**: Machine Learning & Applied AI Research
-- **Scope**: Design and evaluation of deep learning architectures, applied machine learning pipelines, and collaborative experiments within UFPB's artificial intelligence league.
+- **Scope**: Research and evaluation of machine learning architectures, semantic embeddings, collaborative/hybrid ranking models (EASE, SVD, ALS), MMR diversity re-ranking, and multi-objective offline benchmarks within UFPB's AI league.
 
 ### Cortechx League
 - **Role**: Data Researcher (July 2025 - Present)
-- **Domain**: Data Engineering & Human-Computer Interaction
-- **Scope**: Architecting data engineering workflows, analytical pipelines, and interactive React interfaces supporting human-computer interaction and applied data science research.
+- **Domain**: Data Engineering & Predictive Modeling
+- **Scope**: Architecting data engineering workflows, analytical pipelines with DuckDB/Parquet, and machine learning inference services for public and market intelligence datasets.
 
 ### LASER Lab (Robotics Systems Engineering Lab)
 - **Role**: Member / Researcher (June 2025 - December 2025)
-- **Domain**: Robotics, Computer Vision & Embedded C++
-- **Scope**: Implementation of real-time computer vision object detection using YOLO, autonomous robotic control algorithms, and embedded C++ modules integrated with ROS (Robot Operating System).
+- **Domain**: Embedded C++ & Autonomous Systems
+- **Scope**: Implemented embedded C++ modules, real-time detection pipelines, and autonomous control algorithms.
 
 ---
 
 ## 3. Technical Skills & Architecture Layers
 
-### Layer 01: Machine Learning & Computer Vision
-- **Frameworks & Tools**: PyTorch, Scikit-learn, OpenCV, YOLO
-- **Specializations**: Deep Neural Networks, Audio DSP & STFT (Short-Time Fourier Transform), Spectral Audio Processing, Neuroevolution & Genetic Algorithms, Real-Time Inference Pipelines.
+### Layer 01: Machine Learning & AI
+- **Frameworks & Paradigms**: Supervised & Ensemble Learning, Deep Learning & Neural Networks, Representation Learning & Embeddings, PyTorch, Scikit-learn, Audio Signal Processing (DSP).
 
-### Layer 02: High-Performance & Robotics Systems
-- **Languages & Frameworks**: C++17, pybind11, Python 3.11+, ROS (Robot Operating System)
-- **Specializations**: Native computational kernels, low-latency similarity & matrix computation, Python/C++ FFI interoperability, deterministic control loops, embedded robotics perception.
+### Layer 02: Optimization & C++ Systems
+- **Languages & Paradigms**: C++17, pybind11, Combinatorial Optimization, Metaheuristics & Local Search, Evolutionary Computation, Algorithms & Data Structures, Complexity Analysis & Benchmarking.
 
-### Layer 03: Data Engineering & Interactive Systems
-- **Tools**: Pandas, NumPy, FastAPI, Docker, Linux, React 19, Three.js, Vite
-- **Specializations**: Structured data ingestion, statistical modeling, model serving REST APIs, SSE telemetry, high-performance 3D web previewers.
+### Layer 03: Data Engineering & Backend Systems
+- **Tools & Paradigms**: Python, SQL & Analytical Engines, Data Wrangling & Feature Engineering, Columnar Storage & Pipelines, REST APIs & Model Serving, Docker & Linux.
 
 ---
 
 ## 4. Key Projects & Systems
 
 ### Music2Chart (Live at https://music2chart.adiels.me/)
-- **Description**: Automated high-fidelity audio-to-chart workstation for rhythm games Clone Hero and YARG (Yet Another Rhythm Game).
-- **Core Pipeline**: Audio Ingestion (MP3, WAV, FLAC, OGG) → Neural Stem Separation & Spectral Audio DSP → 192 PPQ Dynamic Beat Grids & Game Design Heuristics → Real-Time Three.js 3D Highway Preview → Tournament-Grade `.chart` and `.sng` (SongBinary v1) Package Export.
-- **Technologies**: PyTorch, FastAPI, Python 3.11+, React 19, Three.js, Docker, Google Cloud Run, GitHub Pages.
+- **Description**: Automated high-fidelity audio-to-chart workstation for rhythm games Clone Hero and YARG.
+- **Technologies**: PyTorch, FastAPI, Python, Audio DSP, 3D Highway Previewer.
 
-### Snake AI & Neuroevolution
+### Fair Sequences — RTVP (MS-VNS) (https://github.com/Adiells/rtvp)
+- **Description**: C++17 Multi-Start Variable Neighborhood Search (MS-VNS) metaheuristic solver for the Response Time Variability Problem (RTVP), combining probabilistic lottery construction, 3-shift VND local search, and multi-level perturbations to generate fair cyclic sequences.
+- **Technologies**: C++17, MS-VNS, VND, Metaheuristics, Combinatorial Optimization.
+
+### SEMEAR — Market Intelligence (https://github.com/Adiells/SEMEAR)
+- **Description**: Market intelligence platform predicting business risk and survival for small companies in Paraíba using Receita Federal microdata, municipal GDP indicators, robust/target feature encoding, LightGBM classification, and FastAPI inference.
+- **Technologies**: Python, LightGBM, Scikit-learn, Category Encoders, FastAPI.
+
+### Neuroevolution Snake (https://github.com/Adiells/neuro-evolution-snake)
 - **Description**: Autonomous spatial navigation and decision-making system using genetic algorithms and feedforward neural controllers.
-- **Technologies**: Python, Genetic Algorithms, Neural Optimization.
+- **Technologies**: Python, Genetic Algorithms, Neural Networks.
 
-### High-Performance Vector Recommendation Kernel
-- **Description**: C++17 compute engine exposed to Python via pybind11 for sub-millisecond vector similarity calculations and matrix operations.
-- **Technologies**: C++17, pybind11, SIMD/Cache-aware data structures.
-
-### Autonomous Robotic Vehicle Perception
-- **Description**: ROS-integrated visual tracking and obstacle avoidance pipeline for mobile robotics.
-- **Technologies**: ROS, C++, YOLO, OpenCV.
+### Structured Recommendation System (https://github.com/Adiells/structured-recommendation-system)
+- **Description**: Hybrid Python/C++17 collaborative filtering engine exposed via pybind11 with a Textual TUI.
+- **Technologies**: C++17, pybind11, Python, Textual.
 
 ---
 
