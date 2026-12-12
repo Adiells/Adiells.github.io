@@ -94,9 +94,10 @@ function TechList({ tools }) {
 }
 
 function ProjectLinks({ project, flagship = false }) {
+  const hasLiveApp = Boolean(project.link && project.link !== project.repo);
   return <div className={styles.actions}>
-    {flagship && project.link && <a className={styles.primaryAction} href={project.link} target="_blank" rel="noreferrer">Launch Live App <ArrowUpRightIcon size={18} /></a>}
-    {project.repo && <a className={flagship ? styles.secondaryAction : styles.sourceLink} href={project.repo} target="_blank" rel="noreferrer">{flagship ? 'Source Code' : 'View source'} <GitHubIcon size={18} /></a>}
+    {hasLiveApp && <a className={flagship ? styles.primaryAction : styles.sourceLink} href={project.link} target="_blank" rel="noreferrer">{flagship ? 'Launch Live App' : 'Live App'} <ArrowUpRightIcon size={18} /></a>}
+    {project.repo && <a className={flagship && !hasLiveApp ? styles.primaryAction : flagship ? styles.secondaryAction : styles.sourceLink} href={project.repo} target="_blank" rel="noreferrer">{flagship ? 'Source Code' : 'View source'} <GitHubIcon size={18} /></a>}
   </div>;
 }
 
@@ -127,12 +128,14 @@ export function Projects({ projects = [] }) {
         <h3>{flagship.title}</h3>
         <p className={styles.highlight}>{flagship.highlight}</p>
         <p className={styles.description}>{flagship.description}</p>
-        <Architecture project={flagship} />
         <Metrics metrics={flagship.architecture?.metrics || flagship.metrics} />
         <TechList tools={flagship.tools} />
         <ProjectLinks project={flagship} flagship />
       </div>
-      <MediaPreview project={flagship} />
+      <div className={styles.flagshipVisual}>
+        <MediaPreview project={flagship} />
+        <Architecture project={flagship} />
+      </div>
     </article>}
     <div className={styles.projectGrid}>{studies.map((project) => <ProjectCard key={project.slug} project={project} />)}</div>
   </section>;
