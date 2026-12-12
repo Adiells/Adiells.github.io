@@ -7,9 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest run",
-    "deploy": "vite build --outDir docs",
-    "deploy:gh": "vite build && gh-pages -d dist -b gh-pages"
+    "test": "vitest run"
   },
   "dependencies": {
     "react": "^19.2.0",
