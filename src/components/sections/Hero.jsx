@@ -41,7 +41,7 @@ export function Hero({ profile, onNavigate }) {
         <div className={styles.identity}>
           <span className={styles.avatarWrap}>
             <img
-              src={asset(profile.photo || 'eu.webp')}
+              src={asset(profile.photo || 'images/profile.webp')}
               alt=""
               aria-hidden="true"
               className={styles.eyebrowAvatar}
@@ -92,7 +92,7 @@ export function Hero({ profile, onNavigate }) {
       <div className={styles.portraitCol}>
         <div className={styles.circularPortrait}>
           <img
-            src={asset(profile.photo || 'eu.webp')}
+            src={asset(profile.photo || 'images/profile.webp')}
             alt={profile.name}
             className={styles.portraitImg}
             width="280"

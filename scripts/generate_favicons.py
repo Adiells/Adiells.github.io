@@ -13,7 +13,7 @@ PUBLIC_DIR = REPO_ROOT / "public"
 
 def render_master(dim: int = 1024) -> Image.Image:
     """Render high-resolution master icon with solid pure black background."""
-    logo = Image.open(PUBLIC_DIR / "white-logo.png")
+    logo = Image.open(PUBLIC_DIR / "images" / "brand" / "logo-white.png")
     bbox = logo.getbbox()
     logo_crop = logo.crop(bbox)
 
@@ -37,13 +37,13 @@ def main() -> None:
     master = render_master(1024)
 
     # Save master logo.png on black background
-    master.save(PUBLIC_DIR / "logo.png", format="PNG", optimize=True)
+    master.save(PUBLIC_DIR / "images" / "brand" / "logo.png", format="PNG", optimize=True)
 
     # Save black-logo.png (black A on transparent) for light backgrounds
-    logo = Image.open(PUBLIC_DIR / "white-logo.png")
+    logo = Image.open(PUBLIC_DIR / "images" / "brand" / "logo-white.png")
     black_logo = Image.new("RGBA", logo.size, (0, 0, 0, 0))
     black_logo.putalpha(logo.split()[-1])
-    black_logo.save(PUBLIC_DIR / "black-logo.png", format="PNG", optimize=True)
+    black_logo.save(PUBLIC_DIR / "images" / "brand" / "logo-black.png", format="PNG", optimize=True)
 
     sizes = {
         "favicon-48x48.png": 48,

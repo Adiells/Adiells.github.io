@@ -61,7 +61,10 @@ O deploy para o GitHub Pages é automatizado pelo workflow [deploy.yml](.github/
 ```text
 ├── .agents/skills/        # Skills locais do projeto (ex.: portfolio-skills-taxonomy)
 ├── .github/workflows/     # Pipeline de CI/CD para o GitHub Pages
-├── public/                # Assets estáticos (.webm, .webp, favicons, CNAME, llms*.txt)
+├── public/
+│   ├── images/            # Fotos de perfil, labs e marca (brand/)
+│   ├── videos/            # Vídeos demonstrativos (.webm) dos projetos
+│   └── ...                # Favicons, CNAME, robots.txt, sitemap.xml, llms*.txt
 ├── src/
 │   ├── components/
 │   │   ├── layout/        # TopBar e Footer

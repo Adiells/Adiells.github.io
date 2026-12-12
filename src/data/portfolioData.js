@@ -7,7 +7,7 @@ export const profile = {
   location: 'João Pessoa, Brazil (UTC-3)',
   education: 'B.S. in Data Science & Artificial Intelligence — UFPB',
   status: 'Available for R&D and Software Engineering',
-  photo: 'eu.webp',
+  photo: 'images/profile.webp',
   careerStart: '2025-06-01',
   affiliations: ['UFPB', 'TAIL', 'Cortechx League', 'LASER Lab'],
   focusAreas: [
@@ -122,7 +122,7 @@ export const experiences = [
     icon: 'Brain',
     description:
       'Research and evaluate machine learning architectures, semantic embeddings, hybrid recommendation pipelines, diversity re-ranking, and offline evaluation benchmarks within UFPB’s AI league.',
-    image: 'TAIL.webp',
+    image: 'images/tail.webp',
     tags: ['Machine Learning', 'Embeddings', 'Recommendation Systems', 'Applied Research'],
   },
   {
@@ -135,7 +135,7 @@ export const experiences = [
     icon: 'Users',
     description:
       'Architect data engineering workflows, analytical pipelines with DuckDB/Parquet, and machine learning inference services for public and market intelligence datasets.',
-    image: 'cortechx.webp',
+    image: 'images/cortechx.webp',
     tags: ['Python', 'Data Engineering', 'LightGBM', 'FastAPI', 'DuckDB'],
   },
   {
@@ -148,7 +148,7 @@ export const experiences = [
     icon: 'Cpu',
     description:
       'Implemented real-time computer vision detection with YOLO, autonomous robotic control algorithms, and embedded C++ modules over ROS.',
-    image: 'laser.webp',
+    image: 'images/laser.webp',
     tags: ['ROS', 'C++', 'Computer Vision', 'Robotics', 'YOLO', 'Embedded Systems'],
   },
 ];
@@ -333,7 +333,7 @@ export const projects = [
     tools: ['C++17', 'MS-VNS', 'VND', 'Metaheuristics', 'Combinatorial Optimization'],
     icon: 'Cpu',
     mediaType: 'video',
-    media: 'rtvp.webm',
+    media: 'videos/rtvp.webm',
     link: null,
     repo: 'https://github.com/Adiells/rtvp',
     metrics: rtvpMetrics,
@@ -358,7 +358,7 @@ export const projects = [
     tools: ['PyTorch', 'Python', 'Audio DSP', 'Deep Learning', 'Neural Networks'],
     icon: 'Brain',
     mediaType: 'video',
-    media: 'music2chart.webm',
+    media: 'videos/music2chart.webm',
     link: 'https://music2chart.adiels.me/',
     repo: 'https://github.com/Adiells/music2chart',
     metrics: music2chartMetrics,
@@ -383,7 +383,7 @@ export const projects = [
     tools: ['Python', 'LightGBM', 'Scikit-learn', 'Category Encoders', 'FastAPI'],
     icon: 'ChartLineUp',
     mediaType: 'video',
-    media: 'semear.webm',
+    media: 'videos/semear.webm',
     link: 'https://github.com/Adiells/SEMEAR',
     repo: 'https://github.com/Adiells/SEMEAR',
     metrics: semearMetrics,
@@ -408,7 +408,7 @@ export const projects = [
     tools: ['Python', 'Genetic Algorithm', 'Neural Networks', 'Pygame'],
     icon: 'Brain',
     mediaType: 'video',
-    media: 'neuroevolution.webm',
+    media: 'videos/neuroevolution.webm',
     link: 'https://github.com/Adiells/neuro-evolution-snake',
     repo: 'https://github.com/Adiells/neuro-evolution-snake',
     metrics: snakeMetrics,
@@ -433,7 +433,7 @@ export const projects = [
     tools: ['Python', 'C++', 'pybind11'],
     icon: 'ChartLineUp',
     mediaType: 'video',
-    media: 'recomendation.webm',
+    media: 'videos/recommendation-system.webm',
     link: 'https://github.com/Adiells/structured-recommendation-system',
     repo: 'https://github.com/Adiells/structured-recommendation-system',
     metrics: recommenderMetrics,
